@@ -1,0 +1,13 @@
+PART 1
+  serial:    suspicious = 6183442, largest = 70 MB, time = 0.85 s
+  parallel:  suspicious = 6183442, largest = 70 MB, time = 0.75 s   CORRECT
+PART 2
+  colleague: suspicious = 6238419   WRONG
+PART 3
+  thread 0:   211 MB    6.8%
+  thread 1:   197 MB    6.4%
+  thread 2:   213 MB    6.9%
+  thread 3:  2469 MB   79.9%
+PART 4
+  loop A: 0 wrong values
+  loop B: 499999 wrong values
